@@ -1,0 +1,44 @@
+{
+  "api_key": "YOUR_GOOGLE_GEMINI_API_KEY_HERE",
+  "mode": "edit",
+  "prompt": "",
+  "api_key_visible": false,
+  "chatbot_model": "gemini-2.5-flash",
+  "models": {
+    "gemini-2.5-pro": {
+      "name": "🚀 Gemini 2.5 Pro",
+      "description": "Most powerful for complex tasks",
+      "maxOutputTokens": 8192,
+      "temperature": 0.7,
+      "tier": "paid"
+    },
+    "gemini-2.5-flash": {
+      "name": "⚡ Gemini 2.5 Flash", 
+      "description": "Fast and balanced",
+      "maxOutputTokens": 4096,
+      "temperature": 0.8,
+      "tier": "free/paid"
+    },
+    "gemini-2.5-flash-lite": {
+      "name": "💨 Gemini 2.5 Flash Lite",
+      "description": "Ultra-fast for quick questions", 
+      "maxOutputTokens": 2048,
+      "temperature": 0.9,
+      "tier": "free"
+    },
+    "gemini-2.0-flash": {
+      "name": "🎯 Gemini 2.0 Flash",
+      "description": "Multimodal optimized",
+      "maxOutputTokens": 4096,
+      "temperature": 0.8,
+      "tier": "free"
+    },
+    "gemini-2.0-flash-lite": {
+      "name": "🔧 Gemini 2.0 Flash Lite",
+      "description": "Cost-effective for simple tasks",
+      "maxOutputTokens": 1024,
+      "temperature": 0.9,
+      "tier": "free"
+    }
+  }
+}
